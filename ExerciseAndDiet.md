@@ -6,7 +6,7 @@ Be aware that in addition to the varying information on various activities, your
 |-----------------|---------------|-----------|
 | Sitting Still   | 1   to 1.5    | |
 | Yoga/stretching | 3.2 to 5      | |
-| Sex*            | 4.2           |  4 |
+| Sex**           | 4.2           |  4 |
 | Walking         | 4.5 to 6      | |
 | Weeding         | 6             | 6 | 
 | Yard work       | 6             | 6 | 
