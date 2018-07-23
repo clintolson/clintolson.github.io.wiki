@@ -3,3 +3,4 @@
 ## Interesting Information (at least to me :)
 * [[Exercise and Diet Info|ExerciseAndDiet]]
 * [[Chromebook Tips and Tricks]]
+* [[Cocktails]]
